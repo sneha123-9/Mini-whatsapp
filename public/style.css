@@ -1,0 +1,137 @@
+/* RESET + BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e5ddd5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+/* HEADER */
+h2, h3 {
+    color: #075e54;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* COMMON BUTTON */
+button {
+    padding: 8px 16px;
+    background-color: #075e54;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #064c46;
+}
+
+/* -------------------- */
+/* CHAT CARD (index.ejs) */
+/* -------------------- */
+.chat {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 15px 20px;
+    width: 90%;
+    max-width: 600px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.chat p:first-child {
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.chat .msg {
+    background-color: #dcf8c6;
+    padding: 12px 16px;
+    border-radius: 20px;
+    margin: 10px 0;
+    position: relative;
+}
+
+.chat hr {
+    margin: 10px 0;
+    border: 0;
+    border-top: 1px solid #ccc;
+}
+
+.chat form {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* -------------------- */
+/* NEW + EDIT FORM STYLES */
+/* -------------------- */
+form {
+    width: 100%;
+    max-width: 500px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+}
+
+/* Input and Textarea */
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    font-size: 1rem;
+    background-color: #f9f9f9;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* LABELS and helper text */
+form p,
+form label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 1rem;
+}
+
+/* TIMESTAMP */
+.timestamp {
+    text-align: right;
+    font-size: 0.8rem;
+    color: gray;
+}
+
+/* BACK LINK */
+a.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #075e54;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+a.back-link:hover {
+    text-decoration: underline;
+}
